@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+
+  --color-navy: #0A192F;
+  --color-navy-light: #112240;
+  --color-beige: #F5F5DC;
+  --color-cream: #FDF5E6;
+  --color-gold: #D4AF37;
+  --color-gold-light: #F1D592;
+
+  --color-background: var(--color-cream);
+  --color-foreground: var(--color-navy);
+  
+  --color-card: #ffffff;
+  --color-card-foreground: var(--color-navy);
+  
+  --color-primary: var(--color-navy);
+  --color-primary-foreground: var(--color-cream);
+  
+  --color-accent: var(--color-gold);
+  --color-accent-foreground: var(--color-navy);
+
+  --color-border: color-mix(in srgb, var(--color-navy) 10%, transparent);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+
+  * {
+    @apply border-border;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #F1D592 50%, #D4AF37 100%);
+}
+
+.navy-gradient {
+  background: linear-gradient(135deg, #0A192F 0%, #112240 100%);
+}
